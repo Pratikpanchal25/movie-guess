@@ -1,0 +1,5 @@
+{
+  "name": "Guess The Movie – India Edition",
+  "description": "A real-time multiplayer Bollywood movie guessing game. Hosts can generate movie titles using Gemini AI, while friends join via room codes to guess letters and solve the puzzle.",
+  "requestFramePermissions": []
+}
